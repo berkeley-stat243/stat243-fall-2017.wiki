@@ -1,0 +1,1 @@
+* `ls --all` exists on Linux but not Mac
